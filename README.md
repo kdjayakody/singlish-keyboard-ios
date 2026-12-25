@@ -105,4 +105,6 @@ xcodebuild test -project "Singlish Pro.xcodeproj" \
 
 ## License
 
-Copyright © 2026 KDJ Lanka (Pvt) Ltd. All rights reserved.
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright © 2026 KDJ Lanka (Pvt) Ltd.
