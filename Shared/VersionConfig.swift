@@ -1,7 +1,8 @@
 import Foundation
 
-/// Centralized version configuration for Singlish LK
-/// Update these values to change the app version across all targets
+/// Displayed version strings for Singlish LK.
+/// Keep these values in sync with MARKETING_VERSION and CURRENT_PROJECT_VERSION
+/// on the Singlish Pro and SinglishKeyboard targets in Xcode.
 enum VersionConfig {
     /// Marketing version (e.g., "1.0", "1.1", "2.0")
     static let marketingVersion = "1.0"

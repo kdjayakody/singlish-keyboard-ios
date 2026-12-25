@@ -24,6 +24,7 @@ echo "--------------------"
 [ -f "$PROJECT_DIR/Singlish Pro/ContentView.swift" ] && pass "ContentView exists" || fail "ContentView missing"
 [ -f "$PROJECT_DIR/Singlish Pro/SettingsView.swift" ] && pass "SettingsView exists" || fail "SettingsView missing"
 [ -f "$PROJECT_DIR/Singlish Pro/PrivacyInfo.xcprivacy" ] && pass "Privacy manifest exists" || fail "Privacy manifest missing (required for App Store)"
+[ -f "$PROJECT_DIR/SinglishKeyboard/PrivacyInfo.xcprivacy" ] && pass "Keyboard privacy manifest exists" || fail "Keyboard privacy manifest missing (required for App Store)"
 [ -f "$PROJECT_DIR/SinglishKeyboard/KeyboardViewController.swift" ] && pass "Keyboard extension exists" || fail "Keyboard extension missing"
 [ -f "$PROJECT_DIR/Shared/SinglishEngine.swift" ] && pass "Shared engine exists" || fail "Shared engine missing"
 [ -f "$PROJECT_DIR/Shared/KeyboardSettings.swift" ] && pass "Shared settings exist" || fail "Shared settings missing"
@@ -80,6 +81,11 @@ if [ -f "$PROJECT_DIR/Singlish Pro/PrivacyInfo.xcprivacy" ]; then
         pass "NSPrivacyTracking declared in PrivacyInfo.xcprivacy"
     else
         fail "NSPrivacyTracking not found in PrivacyInfo.xcprivacy"
+    fi
+    if grep -q "NSPrivacyAccessedAPICategoryUserDefaults" "$PROJECT_DIR/Singlish Pro/PrivacyInfo.xcprivacy"; then
+        pass "UserDefaults required-reason API declared"
+    else
+        fail "UserDefaults required-reason API missing from PrivacyInfo.xcprivacy"
     fi
 fi
 
