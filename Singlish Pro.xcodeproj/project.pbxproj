@@ -63,11 +63,21 @@
 			);
 			target = 3D770C472F9A1E2900636331 /* SinglishKeyboard */;
 		};
+		3D770C562F9A1E2900636350 /* Exceptions for "Singlish Pro" folder in "Singlish Pro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D770BCD2F9A0A4B00636331 /* Singlish Pro */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3D770BD02F9A0A4B00636331 /* Singlish Pro */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D770C562F9A1E2900636350 /* Exceptions for "Singlish Pro" folder in "Singlish Pro" target */,
+			);
 			path = "Singlish Pro";
 			sourceTree = "<group>";
 		};
@@ -507,6 +517,7 @@
 				DEVELOPMENT_TEAM = XD2W6255MB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Singlish Pro/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Singlish LK";
 				INFOPLIST_KEY_CFBundleURLTypes = "({CFBundleURLName=KDJ.Singlish-Pro;CFBundleURLSchemes=(singlishlk);})";
 				INFOPLIST_KEY_NSPrivacyTracking = NO;
@@ -539,7 +550,7 @@
 				DEVELOPMENT_TEAM = XD2W6255MB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "";
+				INFOPLIST_FILE = "Singlish Pro/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Singlish LK";
 				INFOPLIST_KEY_CFBundleURLTypes = "({CFBundleURLName=KDJ.Singlish-Pro;CFBundleURLSchemes=(singlishlk);})";
 				INFOPLIST_KEY_NSPrivacyTracking = NO;

@@ -616,13 +616,13 @@ struct ContentView: View {
         useCounter.increment()
         let text = sinhalaOutput.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
         if let url = URL(string: "whatsapp://send?text=\(text)") {
-            if UIApplication.shared.canOpenURL(url) {
-                UIApplication.shared.open(url)
-            } else {
-                toastMessage = "WhatsApp not installed"
-                withAnimation { showToast = true }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
-                    withAnimation { showToast = false }
+            UIApplication.shared.open(url, options: [:]) { success in
+                if !success {
+                    toastMessage = "WhatsApp not installed"
+                    withAnimation { showToast = true }
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                        withAnimation { showToast = false }
+                    }
                 }
             }
         }
